@@ -1,0 +1,17 @@
+<html>
+<head>
+    <title>Practical 1</title>
+</head>
+<body bgcolor="lightgrey">
+    <h1><b>CS25010</b></h1>
+    <h2><i>Aditya Nimbalkar</i></h2>
+    <p>
+        My name is <b>Aditya Nimbalkar</b> from <u>Kalmeshwar</u>.<br><br>
+        <i>Currently, I am pursuing B.Tech at SB Jain Institute of Technology.<br>
+        Along with college, I am also learning Digital Marketing to develop my skills.</i>
+    </p>
+    <h2 align="center">
+        <b><u><i>Thank You</i></u></b>
+    </h2>
+</body>
+</html>
